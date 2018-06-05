@@ -11,7 +11,7 @@
 
 ## Target and Proposal
 ### Ziel
-Schnellstmöglich Open Prevo MVP bauen, um den Häusern einen Prototypen zeigen zu können und gemeinsam mit ihnen vorneweg neue Geschäftsfelder zu explorieren, Kunden zu gewinnen und v.a. auch unsere Abwiklungskosten weiter zu reduzieren.
+Schnellstmöglich Open Prevo MVP bauen, um den Häusern einen Prototypen zeigen zu können und gemeinsam mit ihnen vorneweg neue Geschäftsfelder zu explorieren, Kunden zu gewinnen und v.a. auch unsere Abwicklungskosten weiter zu reduzieren.
 Wunschtermin für den Go-Live ist der 1. August 2018
 
 ### Highlevel To Dos (nicht abschliessend)
