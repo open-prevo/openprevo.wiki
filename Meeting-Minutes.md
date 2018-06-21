@@ -1,3 +1,27 @@
+# 2018-06-21: Architecture / tech discussion 
+## Prevo Infrastruktur
+### Container unterstützt?
+
+## OpenPrevo-Hub
+- k8 (x)
+### Partnervermittlung
+#### Container (x)
+- Database / Storage
+- Applicationserver
+ Spring?
+ - JakartaEE compatible
+ - Eclipse compatible
+#### Build / CI
+Gradle
+#### IDEs
+intelliJ (/)
+Eclipse (/)
+#### Implementierungen
+#### Programmiersprache?
+Java 8
+ECMAScript (x)
+
+
 # 2018-05-28: OpenCall
 ## Situation
 * Prevo-Vision ausgearbeitet: Open Source  Oekosystem für Arbeitnehmer/Versicherte, Arbeitgeber, Versicherer & Service Provider
